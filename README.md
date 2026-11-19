@@ -1,121 +1,101 @@
-<h1 align="center">Hi 👋, I'm Sujan Deep</h1>
+<div align="center">
+
+# Hi 👋, I'm Sujan Deep
+
+### **AI Systems & Distributed Applications Engineer**
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit%20Site-0A192F?style=for-the-badge&logo=vercel&logoColor=white)](https://sujandeep-portfolio.netlify.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sujan-deep)
+[![Email](https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sujandeep.work@gmail.com)
 
 <p align="center">
-  <a href="https://sujandeep-portfolio.netlify.app/">
-    <img src="https://img.shields.io/badge/Portfolio-Visit%20Now-0A192F?style=for-the-badge&logo=vercel&logoColor=white" />
-  </a>
+  <em>AI Systems Engineer | Building LLM-as-a-Judge Evals (RAG Triad, MCP), Real-Time Voice AI & Scalable Microservices 🚀</em>
 </p>
 
----
-
-## 🧠 About Me
-
-- 🎓 Computer Science Engineering Student 
-- 🔐 Building **Blockchain-Based Smart Credential Verification System**
-- 🤖 Interested in **Artificial Intelligence, Machine Learning & Cloud**
-- 💡 Passionate about solving real-world problems using technology
-- 🚀 Currently exploring scalable AI + Blockchain integrations
-- 🔬 Turning complex problems into elegant, intelligent solutions
+</div>
 
 ---
 
-## 🛠️ Tech Stack
+## ⚡ What I Do
 
-### 💻 Languages
-<p>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="40"/>
+- 🔬 **LLM Evaluation & Agentic Systems**: Architecting automated LLM-as-a-Judge pipelines, RAG Triad testing engines (Faithfulness, Groundedness, Relevancy), and Model Context Protocol (MCP) toolkits.
+- 🎙️ **Real-Time Voice & Multimodal AI**: Building low-latency conversational voice assistants powered by WebRTC (LiveKit), Whisper transcription, Cartesia TTS, and dynamic tool-calling.
+- ⚙️ **Production Systems & Microservices**: Engineering distributed architectures with FastAPI, Celery, Redis, Docker Compose, PostgreSQL (`pgvector`), and Prometheus/Grafana telemetry.
+- 🛡️ **Data Privacy & Security**: Designing automated PII redaction (audio & text) and cryptographic/blockchain verification systems.
+
+---
+
+## 🚀 Featured Systems & Projects
+
+### 🧠 [Document Intelligence & Multi-Model Evaluation Console](https://github.com/sujandeeep/document-intelligence-evals)
+> **End-to-End Agentic RAG Orchestration via MCP with Automated LLM-as-a-Judge Benchmarking & Telemetry Console**
+- Implemented the **Elephant-Goldfish Model (EGM)** RAG Triad evaluation engine measuring Faithfulness, Context Relevance, and Answer Relevancy.
+- Integrated PostgreSQL (`pgvector`) for persistent semantic memory and Prometheus + Grafana for live evaluation drift monitoring.
+- Built a modern evaluation console in React 19 + Vite supporting multi-model comparative benchmarking across frontier LLMs.
+- *Tech Stack:* `Python`, `FastAPI`, `MCP`, `PostgreSQL/pgvector`, `React 19`, `Vite`, `Docker`, `Prometheus`, `Grafana`
+
+---
+
+### 🎙️ [Call Quality Analyzer](https://github.com/sujandeeep/call-quality-analyzer)
+> **Enterprise-Grade GPU-Accelerated Speech Analytics & Automated Quality Assurance**
+- End-to-end pipeline handling multi-speaker diarization, Whisper speech-to-text, and automated PII audio/text scrubbing.
+- Automated evaluation of customer interaction transcripts against structured scorecards using LLM evaluators.
+- Asynchronous task processing using Celery and Redis to handle concurrent audio streams efficiently.
+- *Tech Stack:* `Python`, `FastAPI`, `PyTorch`, `Whisper`, `Celery`, `Redis`, `Docker Compose`
+
+---
+
+### ⚡ [Real-Time WebRTC Voice Assistant](https://github.com/sujandeeep/local-livekit)
+> **Ultra-Low Latency Conversational Voice Agent with Dynamic Tool Calling**
+- Real-time bidirectional voice agent powered by LiveKit WebRTC, Cartesia TTS, and OpenAI reasoning models.
+- Multimodal topic negotiation and real-time IoT tool calling (controlling smart devices directly via LLM function calls).
+- *Tech Stack:* `LiveKit`, `WebRTC`, `Cartesia`, `FastAPI / Flask`, `OpenAI API`, `JavaScript`
+
+---
+
+### 🐳 [Docker 3-Tier Asynchronous Pipeline](https://github.com/sujandeeep/docker-3tier-async-pipeline)
+> **Production-Style Microservices Architecture with Asynchronous Service Workers**
+- Clean 3-tier distributed system with React frontend, Express API Gateway middleware, and decoupled async workers.
+- Demonstrates resilient end-to-end request lifecycles, error boundaries, and container orchestration.
+- *Tech Stack:* `Docker Compose`, `Node.js`, `Express`, `React`, `Microservices`
+
+---
+
+### 📱 [KCET Flash](https://github.com/sujandeeep/kcet-flash)
+> **Offline-First High-Performance Revision & Gamified Learning Platform**
+- Interactive formulas, smart tracking, and gamified progress tracking built for speed and offline resilience.
+- *Tech Stack:* `TypeScript`, `React`, `PWA`, `Tailwind CSS`
+
+---
+
+### 🔐 [Smart Credential Verification](https://github.com/sujandeeep/Smart-Credential)
+> **Tamper-Proof Academic & Professional Credential Verification**
+- Cryptographic hashing and decentralized ledger principles to verify certificates and transcripts securely.
+- *Tech Stack:* `TypeScript`, `Blockchain Principles`, `Cryptography`, `Node.js`
+
+---
+
+## 🛠️ Technical Arsenal
+
+| Domain | Technologies & Frameworks |
+| :--- | :--- |
+| **AI & LLM Frameworks** | Model Context Protocol (MCP), RAG Triad, LLM-as-a-Judge, pgvector, LangChain paradigms, Embeddings, Prompt Engineering |
+| **Voice & Multimodal** | WebRTC, LiveKit, Whisper (STT), Cartesia (TTS), Speaker Diarization, PII Scrubbing |
+| **Backend & Distributed** | Python, FastAPI, Node.js, Express, Celery, Redis, REST APIs, Microservices |
+| **Data & Telemetry** | PostgreSQL, pgvector, MySQL, MongoDB, Prometheus, Grafana |
+| **Frontend & UI** | React, TypeScript, JavaScript, Vite, Tailwind CSS, HTML5, CSS3 |
+| **DevOps & Cloud** | Docker, Docker Compose, Linux, Git, GitHub Actions, CI/CD |
+
+---
+
+## 📬 Get In Touch
+
+<p align="center">
+  <a href="https://sujandeep-portfolio.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-0A192F?style=for-the-badge&logo=About.me&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/sujan-deep"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="mailto:sujandeep.work@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 </p>
 
-### 🌐 Web Development
-<p>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="40"/>
+<p align="center">
+  <em>⭐ Open to collaborations in AI Systems, Agentic Workflows, and Distributed Infrastructure.</em>
 </p>
-
-### 🤖 AI / Machine Learning
-<p>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original.svg" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" height="40"/>
-</p>
-
-### 🔗 Tools & Database
-<p>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" height="40"/>
-</p>
-
----
-
-## 🚀 Skills & Focus Areas
-
-![Machine Learning](https://img.shields.io/badge/Machine%20Learning-102230?style=for-the-badge&logo=tensorflow&logoColor=orange)
-![Artificial Intelligence](https://img.shields.io/badge/Artificial%20Intelligence-0A192F?style=for-the-badge&logo=openai&logoColor=white)
-![Blockchain](https://img.shields.io/badge/Blockchain-121D33?style=for-the-badge&logo=bitcoin&logoColor=yellow)
-![Cloud Integration](https://img.shields.io/badge/Cloud-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
-![Data Science](https://img.shields.io/badge/Data%20Science-1F77B4?style=for-the-badge&logo=python&logoColor=white)
-
----
-
-## 📌 Featured Projects
-
-🔐 **Blockchain-Based Smart Credential Verification**  
-→ Decentralized system for tamper-proof academic record validation with AI skill analysis.
-
-🎵 **Music Genre Prediction Using ML**  
-→ Predicts song genres using NLP and machine learning models.
-
-🌾 **AI in Agriculture: Crop Yield Prediction**  
-→ Uses ML algorithms to forecast crop production.
-
-🐦 **Twitter Bot & Cyberbullying Detection**  
-→ Detects malicious social media behavior using classification models.
-
----
-
-## 💡 My Philosophy
-
-> *"The best code is the code that solves real problems for real people."*
-
-I believe in building technology that matters—systems that are secure, scalable, and intelligent. Every line of code I write is a step toward creating a smarter, more connected world.
-
----
-
-## 🌐 Portfolio
-
-🔗 https://sujandeep-portfolio.netlify.app/
-
----
-
-## 📫 Connect With Me
-
-<p>
-<a href="https://sujandeep-portfolio.netlify.app/">
-  <img src="https://img.icons8.com/fluency/48/domain.png" height="40"/>
-</a>
-
-<a href="https://www.linkedin.com/in/sujan-deep">
-  <img src="https://img.icons8.com/color/48/linkedin.png" height="40"/>
-</a>
-
-<a href="mailto:sujandeep.work@gmail.com">
-  <img src="https://img.icons8.com/color/48/gmail-new.png" height="40"/>
-</a>
-</p>
-
----
-
-## ⚡ Motto
-
-> Building Secure + Intelligent Systems using AI, Blockchain & Cloud.
-
----
-
-⭐ If you like my work, consider starring my repositories!
