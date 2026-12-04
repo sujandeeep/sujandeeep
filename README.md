@@ -9,7 +9,7 @@
 [![Email](https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sujandeep.work@gmail.com)
 
 <p align="center">
-  <em>AI Systems Engineer | Building LLM-as-a-Judge Evals (RAG Triad, MCP), Real-Time Voice AI & Scalable Microservices 🚀</em>
+  <em>AI Systems Engineer | Building LLM-as-a-Judge Evals (RAG, MCP) and Fine-tuning a vlice model for wake words , Real-Time Voice AI & Scalable Microservices 🚀</em>
 </p>
 
 </div>
